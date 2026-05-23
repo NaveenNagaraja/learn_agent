@@ -1,4 +1,3 @@
-![](https://europe-west1-atp-views-tracker.cloudfunctions.net/working-analytics?notebook=tutorials--agent-with-tavily-web-access--readme)
 
 # Supercharge Your Agent with Web Access Using Tavily
 

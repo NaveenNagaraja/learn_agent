@@ -1,4 +1,3 @@
-![](https://europe-west1-atp-views-tracker.cloudfunctions.net/working-analytics?notebook=tutorials--multi-user-agent-arcade--readme)
 
 # 🚀 Multi-User Agent Tutorial with Arcade.dev
 
